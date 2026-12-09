@@ -1,0 +1,26 @@
+{
+  "name": "test-github",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "generate": "kubb generate"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kubb-labs/test-github.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kubb-labs/test-github/issues"
+  },
+  "homepage": "https://github.com/kubb-labs/test-github#readme",
+  "devDependencies": {
+    "@kubb/plugin-ts": "^6.0.4",
+    "kubb": "^5.40.0"
+  }
+}
