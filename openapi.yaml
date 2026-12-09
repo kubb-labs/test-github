@@ -76,7 +76,7 @@ paths:
       - name: petId
         in: path
         description: ID of the pet
-        required: true
+        required: false
         schema:
           type: string
           format: uuid
