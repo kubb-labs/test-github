@@ -1,0 +1,22 @@
+name: Kubb build
+
+on:
+  pull_request:
+    # `closed` deletes the pull request's Studio runner. GitHub leaves it out by default.
+    types: [opened, synchronize, reopened, closed]
+  # Builds of main are what pull requests compare with.
+  push:
+    branches: ["main"]
+
+permissions:
+  contents: write
+  pull-requests: write
+  # Lets the run prove to Kubb Studio which repository it is, in place of a KUBB_TOKEN secret.
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: kubb-labs/action@v0
