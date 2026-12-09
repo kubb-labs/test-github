@@ -1,0 +1,37 @@
+{
+  "lockfileVersion": 1,
+  "inputs": {
+    "src/gen": {
+      "hash": "4f34f64f749be6767b50739e5fc215b2ec0dfeddeac8ad0dc1fac5c4e2b56a21",
+      "sources": [
+        "openapi.yaml"
+      ]
+    }
+  },
+  "files": {
+    "src/gen/types/Error.ts": {
+      "source": "af567843689a168a030a22fcfe5bda3927d15c52cc844ac10cf6f7105f89a170",
+      "output": "9023ea33281f4580b9c7fbfe780f607321050d8aff11f4a608f21390d035863b"
+    },
+    "src/gen/types/NewPet.ts": {
+      "source": "614657adb8c04f94a3208b76924e90472f5634c6f2c1e1607b433044a26e521a",
+      "output": "f2b4d9de8ff92e8cf78b6e7bf43d51e74f29851657b5e8b2ee9214815fa809dd"
+    },
+    "src/gen/types/Pet.ts": {
+      "source": "947943a29ec4d6bb25c4076062ea8b2810f51119002c589955f4a1ea052a5e70",
+      "output": "837be62c14a94f3d2dcc940c13af5d8886899fa3e59303cd9b24796652a68cf2"
+    },
+    "src/gen/types/PetStatus.ts": {
+      "source": "41f9aa1684e921236155f2eb8275a47240844b339c18001d352eb8f7442ad01e",
+      "output": "4502e0c48fcab7c279c61b9470a66927b787341333e6a0b392edafe53eaa7575"
+    },
+    "src/gen/types/UpdatePet.ts": {
+      "source": "262dd1d966a5b02d2c4f49098fd00da174ab0edcfb78f1219aaadfc50c1d26a7",
+      "output": "b2fe3898b87556f10eae9bd976862822c0393f70b9cc63967fd2fa79bc0d2d64"
+    },
+    "src/gen/types/index.ts": {
+      "source": "8300b942cb039b5efea04744f616147d597934b40f0d8d67fb7579734c60300b",
+      "output": "4a83b83b1f6ca077410eeeefe98a925c2c195e6ef0bbefe1abbed9e334cd6b5b"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+export type { Error } from './Error'
+export type { NewPet } from './NewPet'
+export type { Pet } from './Pet'
+export type { PetStatusKey } from './PetStatus'
+export type { UpdatePet } from './UpdatePet'
+export { petStatus } from './PetStatus'
