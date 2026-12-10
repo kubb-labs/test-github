@@ -4,9 +4,19 @@ on:
   pull_request:
     # `closed` deletes the pull request's Studio runner. GitHub leaves it out by default.
     types: [opened, synchronize, reopened, closed]
-  # Builds of main are what pull requests compare with.
-  push:
-    branches: ["main"]
+  # Run it by hand to publish a release of the branch you pick. Kubb Studio also starts it after a release when the
+  # project sends releases to GitHub: with a build-id, the action downloads that build instead of making one.
+  workflow_dispatch:
+    inputs:
+      build-id:
+        description: Kubb Studio build to download. Leave it empty to publish a release
+        required: false
+      version:
+        description: Version of that build
+        required: false
+      package-name:
+        description: Package name of that build
+        required: false
 
 permissions:
   contents: write
